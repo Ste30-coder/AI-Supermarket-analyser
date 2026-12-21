@@ -31,6 +31,14 @@ def ingest_data(db_path: Path = DB_PATH) -> dict[str, int]:
     return counts
 
 
+def load_demo_cross_floor_pairs(db_path: Path = DB_PATH) -> None:
+    """Load synthetic pairs into their own table without changing the source artifacts."""
+    frame = pd.read_csv(BASE_DIR / "demo_cross_floor_pairs.csv")
+    with sqlite3.connect(db_path) as connection:
+        frame.to_sql("demo_cross_floor_pairs", connection, if_exists="replace", index=False)
+
+
 if __name__ == "__main__":
     print(ingest_data())
+    load_demo_cross_floor_pairs()
 

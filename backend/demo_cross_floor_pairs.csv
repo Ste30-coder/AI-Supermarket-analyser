@@ -1,0 +1,6 @@
+trigger_item,trigger_floor,recommended_addon,addon_floor,is_cross_floor_pull,co_purchase_count,confidence_pct,lift_score
+GROUND COFFEE,Ground Floor (Essentials),CERAMIC COFFEE MUG,1st Floor (Home & Lifestyle),1,96,24.0,3.20
+PASTA,Ground Floor (Essentials),PASTA SERVING BOWL,1st Floor (Home & Lifestyle),1,81,18.0,2.40
+BAKING FLOUR,Ground Floor (Essentials),MUFFIN TRAY,1st Floor (Home & Lifestyle),1,72,20.0,4.00
+LOOSE LEAF TEA,Ground Floor (Essentials),TEA INFUSER,1st Floor (Home & Lifestyle),1,63,21.0,3.50
+BREAKFAST CEREAL,Ground Floor (Essentials),CEREAL STORAGE CONTAINER,1st Floor (Home & Lifestyle),1,54,15.0,2.50
